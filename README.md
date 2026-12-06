@@ -22,9 +22,8 @@
 
 ### Коротко
 
-5+ лет в ИТ-поддержке и системном администрировании. Веду процессы Service Desk,
-администрирую Jira/Confluence и автоматизирую рутину: Python, PowerShell, Jira REST API,
-LLM-агенты.
+ИТ-поддержка и системное администрирование: процессы Service Desk, Jira/Confluence,
+инфраструктура Windows. Автоматизирую рутину: Python, PowerShell, Jira REST API, LLM-агенты.
 
 ### Чем занимаюсь
 
